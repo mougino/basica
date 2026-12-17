@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+   <item android:id="@+id/stop"
+	android:title="@string/stop"/>
+
+   <item android:id="@+id/editor"
+	android:title="@string/editor"/>
+</menu>

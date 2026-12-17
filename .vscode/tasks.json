@@ -1,0 +1,49 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "env": {
+            "JAVA_TOOL_OPTIONS": "-Xss16m"
+        }
+    },
+    "tasks": [
+        {
+            "label": "1. Build Debug APK",
+            "type": "shell",
+            "command": ".\\gradlew.bat assembleDebug",
+            "group": "build",
+            "problemMatcher": ["$gradle"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "2. Build, Install & Launch on Device",
+            "type": "shell",
+            "command": ".\\gradlew.bat assembleDebug; if ($?) { adb install -r \"build\\outputs\\apk\\debug\\basica-debug.apk\"; adb shell monkey -p com.mougino.basica -c android.intent.category.LAUNCHER 1 }",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gradle"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "3. Clean Build",
+            "type": "shell",
+            "command": ".\\gradlew.bat clean",
+            "group": "build",
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            }
+        }
+    ]
+}

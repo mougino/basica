@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/prefsRoot"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:fitsSystemWindows="true"
+	android:background="#EDF2F7"
+>
+	<!-- Header Bar (matches FileManager / LoadFile / About) -->
+	<LinearLayout
+		android:id="@+id/prefsHeader"
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_vertical"
+		android:paddingLeft="8dp"
+		android:paddingRight="8dp"
+		android:paddingTop="8dp"
+		android:paddingBottom="8dp"
+		android:background="#EDF2F7"
+	>
+		<ImageButton
+			android:id="@+id/btnPrefsBack"
+			android:layout_width="36dp"
+			android:layout_height="36dp"
+			android:src="@drawable/ic_back_arrow"
+			android:scaleType="centerInside"
+			android:contentDescription="Back"
+		/>
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:paddingLeft="12dp"
+			android:paddingRight="8dp"
+		>
+			<TextView
+				android:id="@+id/tvPrefsTitle"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/settings_name"
+				android:textColor="#1A2230"
+				android:textSize="18sp"
+				android:textStyle="bold"
+			/>
+			<TextView
+				android:id="@+id/tvPrefsSubtitle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:text="basica configuration"
+				android:textColor="#0E8A9E"
+				android:textSize="12sp"
+				android:singleLine="true"
+				android:ellipsize="end"
+			/>
+		</LinearLayout>
+	</LinearLayout>
+
+	<View
+		android:id="@+id/prefsDivider"
+		android:layout_width="match_parent"
+		android:layout_height="1dp"
+		android:background="#CBD5E1"
+	/>
+
+	<ListView
+		android:id="@android:id/list"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+		android:drawSelectorOnTop="false"
+		android:cacheColorHint="@android:color/transparent"
+		android:scrollbarAlwaysDrawVerticalTrack="true"
+	/>
+</LinearLayout>

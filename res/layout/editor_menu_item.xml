@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="horizontal"
+	android:layout_width="match_parent"
+	android:layout_height="44dp"
+	android:gravity="center_vertical"
+	android:paddingLeft="14dp"
+	android:paddingRight="16dp"
+>
+	<ImageView
+		android:id="@+id/ivMenuIcon"
+		android:layout_width="18dp"
+		android:layout_height="18dp"
+		android:layout_marginRight="12dp"
+		android:contentDescription="@null"
+	/>
+
+	<TextView
+		android:id="@+id/tvMenuTitle"
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_weight="1"
+		android:textSize="15sp"
+		android:singleLine="true"
+	/>
+</LinearLayout>

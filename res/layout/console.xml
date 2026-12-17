@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/top_layout"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:fitsSystemWindows="true"
+>
+	<LinearLayout
+		android:id="@+id/consoleRoot"
+		android:orientation="vertical"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#EDF2F7"
+	>
+		<!-- Custom Header Bar (matches FileManager / LoadFile / About / Search) -->
+		<LinearLayout
+			android:id="@+id/consoleHeader"
+			android:orientation="horizontal"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:paddingLeft="8dp"
+			android:paddingRight="8dp"
+			android:paddingTop="8dp"
+			android:paddingBottom="8dp"
+			android:background="#EDF2F7"
+		>
+			<ImageButton
+				android:id="@+id/btnConsoleBack"
+				android:layout_width="36dp"
+				android:layout_height="36dp"
+				android:src="@drawable/ic_back_arrow"
+				android:scaleType="centerInside"
+				android:contentDescription="Back"
+			/>
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:paddingLeft="12dp"
+				android:paddingRight="8dp"
+			>
+				<TextView
+					android:id="@+id/tvConsoleTitle"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="@string/run_name"
+					android:textColor="#1A2230"
+					android:textSize="18sp"
+					android:textStyle="bold"
+					android:singleLine="true"
+					android:ellipsize="end"
+				/>
+				<TextView
+					android:id="@+id/tvConsoleSubtitle"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text=""
+					android:textColor="#0E8A9E"
+					android:textSize="12sp"
+					android:singleLine="true"
+					android:ellipsize="end"
+					android:visibility="gone"
+				/>
+			</LinearLayout>
+
+			<!-- Overflow Menu (only shown if program sets custom MENU.SET items) -->
+			<TextView
+				android:id="@+id/btnConsoleMore"
+				android:layout_width="36dp"
+				android:layout_height="36dp"
+				android:gravity="center"
+				android:text="⋮"
+				android:textColor="#1A2230"
+				android:textSize="20sp"
+				android:textStyle="bold"
+				android:visibility="gone"
+				android:background="?android:attr/selectableItemBackground"
+			/>
+		</LinearLayout>
+
+		<View
+			android:id="@+id/consoleDivider"
+			android:layout_width="match_parent"
+			android:layout_height="1dp"
+			android:background="#CBD5E1"
+		/>
+
+		<view class="com.mougino.basica.Run$ConsoleListView"
+			android:id="@+id/console_view"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:divider="#80000000"
+			android:dividerHeight="1dp"
+			android:fastScrollEnabled="false"
+			android:listSelector="#00000000"
+			android:transcriptMode="alwaysScroll"
+		/>
+	</LinearLayout>
+</FrameLayout>

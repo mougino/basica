@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<PreferenceScreen
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:android="http://schemas.android.com/apk/res/android"
+>
+	<CheckBoxPreference
+		app:key="dark_mode_pref"
+		app:title="Dark mode"
+		app:summary="Use dark color theme across editor, console, and file manager"
+		app:defaultValue="false"
+	/>
+
+	<PreferenceScreen
+		app:key="editor_pref"
+		app:title="Editor settings"
+		app:summary="Settings for program editor"
+		android:persistent="false"
+	>
+		<CheckBoxPreference
+			app:key="auto_complete_editor"
+			app:title="Editor AutoComplete"
+			app:summary="Suggest commands and show parameter hints"
+			app:defaultValue="true"
+		/>
+		<CheckBoxPreference
+			app:key="line_numbers_editor"
+			app:title="Editor Line Numbers"
+			app:summary="Show line numbers in the left margin"
+			app:defaultValue="true"
+		/>
+		<CheckBoxPreference
+			app:key="lined_editor"
+			app:title="Editor Lines"
+			app:summary="Use lined editor"
+			app:defaultValue="true"
+		/>
+		<CheckBoxPreference
+			app:key="wrap_editor"
+			app:title="Editor Line Wrap"
+			app:summary="Wrap long editor lines"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="autoindent"
+			app:title="Editor AutoIndent"
+			app:summary="Enable editor auto-indent"
+			app:defaultValue="false"
+		/>
+	</PreferenceScreen>
+
+	<PreferenceScreen
+		app:key="console_pref"
+		app:title="Console settings"
+		app:summary="Settings for console and other text screens"
+		android:persistent="false"
+	>
+		<ListPreference
+			app:key="font_pref"
+			app:title="Font Size"
+			app:summary="Select font size for console"
+			app:entries="@array/font_list_preference"
+			app:entryValues="@array/fontvalues_list_preference"
+			app:defaultValue="Small"
+			app:dialogTitle="@string/choose_one"
+			app:negativeButtonText="Cancel"
+		/>
+		<ListPreference
+			app:key="csf_pref"
+			app:title="Typeface"
+			app:summary="Select typeface for console"
+			app:entries="@array/csf_list_preference"
+			app:entryValues="@array/csfvalues_list_preference"
+			app:defaultValue="MS"
+			app:dialogTitle="@string/choose_one"
+			app:negativeButtonText="Cancel"
+		/>
+		<CheckBoxPreference
+			app:key="console_menu"
+			app:title="Console Menu"
+			app:summary="Display menu in console and TGet"
+			app:defaultValue="true"
+		/>
+		<CheckBoxPreference
+			app:key="lined_console"
+			app:title="Console Lines"
+			app:summary="Use lined console"
+			app:defaultValue="true"
+		/>
+	</PreferenceScreen>
+
+	<PreferenceScreen
+		app:key="@string/pref_MAB_key"
+		app:title="@string/pref_MAB_title"
+		app:summary="@string/pref_MAB_summary"
+		android:persistent="false"
+	>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_run_key"
+			app:title="@string/pref_MAB_run_title"
+			app:summary="@string/pref_MAB_run_summary"
+			app:defaultValue="true"
+		/>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_load_key"
+			app:title="@string/pref_MAB_load_title"
+			app:summary="@string/pref_MAB_load_summary"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_save_key"
+			app:title="@string/pref_MAB_save_title"
+			app:summary="@string/pref_MAB_save_summary"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_clear_key"
+			app:title="@string/pref_MAB_clear_title"
+			app:summary="@string/pref_MAB_clear_summary"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_search_key"
+			app:title="@string/pref_MAB_search_title"
+			app:summary="@string/pref_MAB_search_summary"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="@string/pref_MAB_exit_key"
+			app:title="@string/pref_MAB_exit_title"
+			app:summary="@string/pref_MAB_exit_summary"
+			app:defaultValue="true"
+		/>
+	</PreferenceScreen>
+
+	<ListPreference
+		app:key="so_pref"
+		app:title="Screen orientation"
+		app:summary="Select orientation"
+		app:entries="@array/orientation_list_preference"
+		app:entryValues="@array/orientationvalues_list_preference"
+		app:defaultValue="0"
+		app:dialogTitle="@string/choose_one"
+		app:negativeButtonText="Cancel"
+	/>
+	<CheckBoxPreference
+		app:key="gr_accel"
+		app:title="Graphic acceleration"
+		app:summary="Enable graphic acceleration"
+		app:defaultValue="true"
+	/>
+	<PreferenceScreen
+        app:key="ftp_pref"
+        app:title="FTP server settings"
+        app:summary="Change configuration"
+        android:persistent="false"
+	>
+		<EditTextPreference
+			app:key="ftp_port"
+			app:title="Server port"
+			app:summary="Change command port"
+			android:digits="0123456789"
+			android:inputType="number"
+			app:defaultValue="2345"
+			app:dialogTitle="Enter Ftp Server Port\n(1025 to 65535)"
+			app:positiveButtonText="OK"
+			app:negativeButtonText="Cancel"
+		/>
+		<EditTextPreference
+			app:key="ftp_username"
+			app:title="FTP username"
+			app:summary="Change username"
+			app:defaultValue="basica"
+			app:dialogTitle="Enter username"
+			app:positiveButtonText="OK"
+			app:negativeButtonText="Cancel"
+		/>
+		<EditTextPreference
+			app:key="ftp_password"
+			app:title="FTP password"
+			app:summary="Change password"
+			app:defaultValue="basica"
+			app:dialogTitle="Enter password"
+			app:positiveButtonText="OK"
+			app:negativeButtonText="Cancel"
+		/>
+		<CheckBoxPreference
+			app:key="ftp_autostart"
+			app:title="Autostart FTP server"
+			app:summary="Start FTP server automatically when basica opens"
+			app:defaultValue="false"
+		/>
+		<CheckBoxPreference
+			app:key="ftp_show_notif"
+			app:title="Show server notification at startup"
+			app:summary="Display FTP notification when autostart is disabled"
+			app:defaultValue="true"
+		/>
+		<Preference
+			app:key="ftp_start_now"
+			app:title="Start FTP server now"
+			app:summary="Start server and show status-bar notification"
+			android:persistent="false"
+		/>
+    </PreferenceScreen>
+</PreferenceScreen>

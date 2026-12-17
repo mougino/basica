@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/resRoot"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:fitsSystemWindows="true">
+
+	<!-- Header Bar -->
+	<LinearLayout
+		android:id="@+id/resHeader"
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_vertical"
+		android:paddingLeft="8dp"
+		android:paddingRight="8dp"
+		android:paddingTop="8dp"
+		android:paddingBottom="8dp"
+		android:background="#EDF2F7"
+	>
+		<ImageButton
+			android:id="@+id/btnResBack"
+			android:layout_width="36dp"
+			android:layout_height="36dp"
+			android:src="@drawable/ic_back_arrow"
+			android:scaleType="centerInside"
+			android:contentDescription="Back"
+		/>
+
+		<LinearLayout
+			android:orientation="vertical"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:paddingLeft="12dp"
+			android:paddingRight="8dp"
+		>
+			<TextView
+				android:id="@+id/tvResTitle"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Resource Picker"
+				android:textColor="#1A2230"
+				android:textSize="18sp"
+				android:textStyle="bold"
+			/>
+			<TextView
+				android:id="@+id/tvResPath"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:text="basica/data"
+				android:textColor="#0E8A9E"
+				android:textSize="12sp"
+				android:singleLine="true"
+				android:ellipsize="start"
+			/>
+		</LinearLayout>
+	</LinearLayout>
+
+	<View
+		android:id="@+id/resDivider"
+		android:layout_width="match_parent"
+		android:layout_height="1dp"
+		android:background="#CBD5E1"
+	/>
+
+	<!-- File & Subfolder List -->
+	<ListView
+		android:id="@+id/resListView"
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+	/>
+
+	<!-- Bottom Action Bar (hidden until >= 1 file selected) -->
+	<LinearLayout
+		android:id="@+id/resActionBar"
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:visibility="gone"
+		android:padding="6dp"
+		android:background="#EDF2F7"
+	>
+		<Button
+			android:id="@+id/btnSelectResource"
+			android:layout_width="match_parent"
+			android:layout_height="42dp"
+			android:text="Select as resource"
+			android:textColor="#1A2230"
+			android:textSize="14sp"
+			android:textStyle="bold"
+			android:background="#DCE5EF"
+		/>
+	</LinearLayout>
+</LinearLayout>

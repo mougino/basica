@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/aboutRoot"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true"
+        android:background="#EDF2F7">
+
+		<!-- Header Bar (matches FileManager / LoadFile / Command List) -->
+		<LinearLayout
+			android:id="@+id/aboutHeader"
+			android:orientation="horizontal"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:paddingLeft="8dp"
+			android:paddingRight="8dp"
+			android:paddingTop="8dp"
+			android:paddingBottom="8dp"
+			android:background="#EDF2F7"
+		>
+			<ImageButton
+				android:id="@+id/btnAboutBack"
+				android:layout_width="36dp"
+				android:layout_height="36dp"
+				android:src="@drawable/ic_back_arrow"
+				android:scaleType="centerInside"
+				android:contentDescription="Back"
+			/>
+
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:layout_weight="1"
+				android:paddingLeft="12dp"
+				android:paddingRight="8dp"
+			>
+				<TextView
+					android:id="@+id/tvAboutTitle"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="@string/about_name"
+					android:textColor="#1A2230"
+					android:textSize="18sp"
+					android:textStyle="bold"
+				/>
+				<TextView
+					android:id="@+id/tvAboutSubtitle"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Basic language interpreter for Android"
+					android:textColor="#0E8A9E"
+					android:textSize="12sp"
+					android:singleLine="true"
+					android:ellipsize="end"
+				/>
+			</LinearLayout>
+		</LinearLayout>
+
+		<View
+			android:id="@+id/aboutDivider"
+			android:layout_width="match_parent"
+			android:layout_height="1dp"
+			android:background="#CBD5E1"
+		/>
+
+		<!-- Scrollable Body -->
+		<ScrollView
+			android:id="@+id/aboutBodyScroll"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:fillViewport="true"
+			android:background="#F8FAFC"
+		>
+			<LinearLayout
+				android:orientation="vertical"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_horizontal"
+				android:padding="16dp"
+			>
+				<LinearLayout
+					android:id="@+id/about_brand_row"
+					android:orientation="horizontal"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:gravity="bottom|center_horizontal"
+					android:paddingTop="6dp"
+					android:paddingBottom="12dp"
+				>
+					<ImageView
+						android:id="@+id/about_logo_label"
+						android:layout_width="wrap_content"
+						android:layout_height="32dp"
+						android:adjustViewBounds="true"
+						android:scaleType="fitCenter"
+						android:src="@drawable/basica_label"
+						android:contentDescription="@string/app_name"
+					/>
+
+					<TextView
+						android:id="@+id/about_tv1"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:paddingLeft="8dp"
+						android:textColor="#475569"
+						android:textSize="15sp"
+						android:textStyle="bold"
+					/>
+				</LinearLayout>
+
+				<TextView
+					android:id="@+id/about_tv2"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:paddingBottom="20dp"
+					android:gravity="center_horizontal"
+					android:textColor="#475569"
+					android:textSize="14sp"
+					android:lineSpacingMultiplier="1.2"
+					android:text="@string/about_text2"
+				/>
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:gravity="center_horizontal"
+					android:orientation="vertical"
+					android:layout_marginLeft="24dp"
+					android:layout_marginRight="24dp"
+				>
+					<Button
+						android:id="@+id/about_btn_license"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="10dp"
+						android:padding="12dp"
+						android:textSize="15sp"
+						android:text="@string/about_text_btn_license"
+						android:textAllCaps="false"
+						android:textColor="#1A2230"
+						android:background="#DCE5EF"
+					/>
+					<Button
+						android:id="@+id/about_btn_homepage"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="10dp"
+						android:padding="12dp"
+						android:textSize="15sp"
+						android:text="@string/about_text_btn_homepage"
+						android:textAllCaps="false"
+						android:textColor="#1A2230"
+						android:background="#DCE5EF"
+					/>
+					<Button
+						android:id="@+id/about_btn_forum"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="10dp"
+						android:padding="12dp"
+						android:textSize="15sp"
+						android:text="@string/about_text_btn_forum"
+						android:textAllCaps="false"
+						android:textColor="#1A2230"
+						android:background="#DCE5EF"
+					/>
+					<Button
+						android:id="@+id/about_btn_source"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="8dp"
+						android:padding="12dp"
+						android:textSize="15sp"
+						android:text="@string/about_text_btn_source"
+						android:textAllCaps="false"
+						android:textColor="#1A2230"
+						android:background="#DCE5EF"
+					/>
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+
+		<View
+			android:id="@+id/aboutFooterDivider"
+			android:layout_width="match_parent"
+			android:layout_height="1dp"
+			android:background="#CBD5E1"
+		/>
+
+		<!-- Privacy Footer -->
+		<LinearLayout
+			android:id="@+id/aboutFooter"
+			android:orientation="vertical"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:gravity="center"
+			android:paddingTop="8dp"
+			android:paddingBottom="8dp"
+			android:paddingLeft="16dp"
+			android:paddingRight="16dp"
+			android:background="#EDF2F7"
+		>
+			<TextView
+				android:id="@+id/about_privacy"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_horizontal"
+				android:textColor="#475569"
+				android:textSize="12sp"
+				android:text="@string/about_privacy"
+			/>
+		</LinearLayout>
+	</LinearLayout>
+
+    <!-- Easter Egg Fullscreen Overlay -->
+    <FrameLayout
+        android:id="@+id/easterEggOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/bouncingLogo"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:src="@drawable/basica_logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/app_name" />
+    </FrameLayout>
+
+</FrameLayout>

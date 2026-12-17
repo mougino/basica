@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+	<style name="App_Theme">
+		<item name="android:windowAnimationStyle">@style/NoAnim</item>
+		<item name="android:windowActivityTransitions">false</item>
+		<item name="android:actionBarSize">56dip</item>
+		<item name="android:windowBackground">#FFF8FAFC</item>
+		<item name="android:statusBarColor">#FFEDF2F7</item>
+		<item name="android:navigationBarColor">#FFEDF2F7</item>
+		<item name="android:enforceNavigationBarContrast">false</item>
+		<item name="android:windowContentOverlay">@null</item>
+	</style>
+
+	<style name="Dark_App_Theme" parent="android:Theme.DeviceDefault.NoActionBar">
+		<item name="android:windowAnimationStyle">@style/NoAnim</item>
+		<item name="android:windowActivityTransitions">false</item>
+		<item name="android:windowBackground">#FF000000</item>
+		<item name="android:statusBarColor">#FF000000</item>
+		<item name="android:navigationBarColor">#FF000000</item>
+		<item name="android:enforceNavigationBarContrast">false</item>
+		<item name="android:windowContentOverlay">@null</item>
+	</style>
+
+	<style name="Default_Theme" parent="App_Theme">
+		<item name="android:fitsSystemWindows">true</item>
+	</style>
+
+	<style name="Full_Theme" parent="App_Theme">
+        <item name="android:windowFullscreen">true</item>
+	</style>
+
+	<style name="Immersive_Theme" parent="App_Theme">
+        <item name="android:windowFullscreen">true</item>
+		<item name="android:windowTranslucentNavigation">true</item>
+		<item name="android:windowLayoutInDisplayCutoutMode">always</item>
+	</style>
+
+	<style name="Search_Theme" parent="App_Theme">
+		<item name="android:textAllCaps">false</item>
+	</style>
+
+	<style name="Prefs_Theme" parent="App_Theme">
+	</style>
+
+	<style name="Pre_Theme" parent="App_Theme">
+		<item name="android:windowActionBar">false</item>
+		<item name="android:windowTitleSize">0dp</item>
+	</style>
+
+	<style name="Dialog_Theme" parent="@android:style/Theme.Dialog">
+		<item name="android:windowTitleSize">?android:attr/actionBarSize</item>
+	</style>
+
+	<style name="Hidden_Theme" parent="App_Theme">
+		<item name="android:windowFullscreen">true</item>
+		<item name="android:windowActionBar">false</item>
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowBackground">#FF000000</item>
+		<item name="android:windowIsTranslucent">false</item>
+	</style>
+
+	<style name="NoAnim">
+		<item name="android:windowEnterAnimation">@anim/noanim</item>
+		<item name="android:windowExitAnimation">@anim/noanim</item>
+	</style>
+
+	<style name="s_button">
+		<item name="android:layout_width">0dip</item>
+		<item name="android:layout_height">fill_parent</item>
+		<item name="android:textSize">16dp</item>
+	</style>
+
+	<style name="s_label">
+		<item name="android:textSize">16dp</item>
+		<item name="android:textColor">#ffffff</item>
+		<item name="android:background">#888888</item>
+	</style>
+
+	<style name="s_edit_text">
+		<item name="android:textSize">18dp</item>
+		<item name="android:textColor">#000000</item>
+		<item name="android:background">#ffffff</item>
+		<item name="android:textCursorDrawable">@null</item>
+		<item name="android:paddingTop">1dip</item>
+		<item name="android:paddingLeft">3dip</item>
+		<item name="android:paddingBottom">3dip</item>
+	</style>
+</resources>

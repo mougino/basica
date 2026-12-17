@@ -1,0 +1,22 @@
+
+Caveman	h-anim.png
+	https://opengameart.org/content/running-caveman
+	CC-BY 3.0
+	Made by Hapiel
+
+Starburst s-anim.png
+	https://opengameart.org/content/pixel-art-starburst-effect
+	CC-BY-SA 4.0
+	Art by Kelyn Crandall: kelync.itch.io
+
+
+boxblue.tff was sourced from :
+	https://www.nerdfonts.com/font-downloads
+	BigBlueTerm437NerdFontMono-Regular
+    Info: Nostalgic, based on IBM's CP437 8x14 EGA/VGA charset
+	License: CC BY-SA 4.0
+	https://creativecommons.org/licenses/by-sa/4.0/deed.en
+	(c) 2015 VileR
+
+All other media from;
+	Legacy Rfo-Basic v01.91 (Paul Laughton)

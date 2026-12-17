@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:minHeight="?android:attr/listPreferredItemHeight"
+	android:gravity="center_vertical"
+	android:paddingRight="?android:attr/scrollbarSize">
+
+	<RelativeLayout
+		android:layout_width="0dp"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="16dip"
+		android:layout_marginRight="16dip"
+		android:layout_marginTop="8dip"
+		android:layout_marginBottom="8dip"
+		android:layout_weight="1">
+
+		<TextView android:id="@+id/title"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:singleLine="true"
+			android:ellipsize="marquee"
+			android:fadingEdge="horizontal"
+			android:text="Title 1"
+			android:textColor="#1A2230"
+			android:textSize="16sp"
+		/>
+
+		<TextView android:id="@+id/summary"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_below="@id/title"
+			android:layout_alignLeft="@id/title"
+			android:maxLines="2"
+			android:text="SubTitle 1"
+			android:textColor="#475569"
+			android:textSize="14sp"
+		/>
+	</RelativeLayout>
+
+	<LinearLayout android:id="@+id/widget_frame"
+		android:layout_width="wrap_content"
+		android:layout_height="match_parent"
+		android:gravity="center_vertical"
+		android:orientation="vertical" />
+</LinearLayout>

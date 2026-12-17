@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+	<style name="App_Theme">
+		<item name="android:windowAnimationStyle">@style/NoAnim</item>
+		<item name="android:windowActivityTransitions">false</item>
+		<item name="android:actionBarSize">56dip</item>
+		<item name="android:windowBackground">#FFF8FAFC</item>
+		<item name="android:statusBarColor">#FFEDF2F7</item>
+		<item name="android:navigationBarColor">#FFEDF2F7</item>
+		<item name="android:windowLightStatusBar">true</item>
+		<item name="android:windowLightNavigationBar">true</item>
+		<item name="android:enforceNavigationBarContrast">false</item>
+		<item name="android:windowContentOverlay">@null</item>
+	</style>
+</resources>

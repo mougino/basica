@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+    <!-- For "app_name" and "version" see setup.xml -->
+    <string name="hello">Hello, basica!</string>
+    <string name="first_load_text">
+		!!\n
+		Welcome to basica\n
+		\n
+		Press Menu-&gt;About to get more information\n
+		about basica, including its user manual.\n
+		\n
+		Press Menu-&gt;Load-&gt;sample programs to study\n
+		existing programs, or Menu-&gt;New to start\n
+		writing your own program!\n
+		!!\n
+    </string>
+	<string name="subsequent_load_text">
+		REM Start of basica program\n
+	</string>
+
+    <!-- Activity labels; for "run_name" and "textinput_name" see setup.xml -->
+    <string name="editor_name">Program Editor</string>
+    <string name="about_name">About basica</string>
+    <string name="load_name">Load Program</string>
+    <string name="fileman_name">File Manager</string>
+    <string name="help_name">Command List</string>
+    <string name="settings_name">Preferences</string>
+    <string name="search_name">Find</string>
+    <string name="format_name">Format Code</string>
+    <string name="insertapp_name">Insert #APP...</string>
+    <string name="respicker_name">Resource Picker</string>
+    <string name="compile_name">Compile</string>
+    <string name="gr_name">Graphics</string>
+    <string name="debug_name">Debugger</string>
+    <string name="play_sound_name"> </string>
+    <string name="select_device"> Select device</string>
+    <string name="title_paired_devices">Paired devices</string>
+    <string name="title_other_devices">Other devices</string>
+
+    <string name="button_scan">Scan</string>
+    <string name="none_found">None found</string>
+    <string name="scanning">Scanning</string>
+    <string name ="none_paired">No paired devices</string>
+    <string name ="web_view_name">Web view</string>
+
+    <string name="enter_text_label">Program file name</string>
+    <string name="edit_button_label">Edit</string>
+    <string name="delete_button_label">Delete</string>
+    <string name="enter_text2_label">Icon file name</string>
+    <string name="enter_text3_label">Shortcut name</string>
+
+    <string name="cancel_button_label">Cancel</string>
+    <string name="ok_button_label">OK</string>
+    <string name="yes_button_label">Yes</string>
+    <string name="no_button_label">No</string>
+    <string name="choose_one">Choose one</string>
+    <string name="hex_color">Enter a hex color value</string>
+    <string name="color_chars">0123456789abcdefxABCDEFX#</string>
+
+    <string name="stt_prompt">"Speech to text"</string>
+
+	<!-- Editor menu items -->
+	<string name="run">Run</string>
+	<string name="load">Load</string>
+	<string name="save">Save</string>
+	<string name="fileman">File Manager</string>
+	<string name="search">Find</string>
+	<string name="format">Format Code</string>
+	<string name="clear">New</string>
+	<string name="load_run">Load and Run</string>
+	<string name="save_run">Save and Run</string>
+	<string name="settings">Preferences</string>
+	<string name="spawn">Compile</string>
+	<string name="help">Command List</string>
+	<string name="about">About</string>
+	<string name="exit">Exit</string>
+
+	<!-- Console menu items -->
+	<string name="stop">Stop</string>
+	<string name="editor">Editor</string>
+	<string name="pause">Pause</string>
+
+	<!-- Preference options to put Editor menu items on Action Bar -->
+	<string name="pref_MAB_key">editor_items_on_action_bar</string>
+	<string name="pref_MAB_title">Menu items on action bar</string>
+	<string name="pref_MAB_summary">Editor menu items to show on action bar</string>
+	<string name="pref_MAB_run_key">editor_menu_run_on_action_bar</string>
+	<string name="pref_MAB_run_title">RUN on action bar</string>
+	<string name="pref_MAB_run_summary">Show RUN on action bar if it fits</string>
+	<string name="pref_MAB_load_key">editor_menu_load_on_action_bar</string>
+	<string name="pref_MAB_load_title">LOAD on action bar</string>
+	<string name="pref_MAB_load_summary">Show LOAD on action bar if it fits</string>
+	<string name="pref_MAB_save_key">editor_menu_save_on_action_bar</string>
+	<string name="pref_MAB_save_title">SAVE on action bar</string>
+	<string name="pref_MAB_save_summary">Show SAVE on action bar if it fits</string>
+	<string name="pref_MAB_clear_key">editor_menu_clear_on_action_bar</string>
+	<string name="pref_MAB_clear_title">NEW on action bar</string>
+	<string name="pref_MAB_clear_summary">Show NEW on action bar if it fits</string>
+	<string name="pref_MAB_search_key">editor_menu_search_on_action_bar</string>
+	<string name="pref_MAB_search_title">FIND on action bar</string>
+	<string name="pref_MAB_search_summary">Show FIND on action bar if it fits</string>
+	<string name="pref_MAB_exit_key">editor_menu_exit_on_action_bar</string>
+	<string name="pref_MAB_exit_title">EXIT on action bar</string>
+	<string name="pref_MAB_exit_summary">Show EXIT on action bar if it fits</string>
+
+	<!-- Shortcut stuff -->
+	<string name="no_prog_name">You have not entered a program name.</string>
+	<string name="no_icon_name">You have not entered an icon file name.</string>
+	<string name="no_shortcut_name">You have not entered a shortcut name.</string>
+	<string name="no_prog_file">The program file does not exist (you can create it later).</string>
+	<string name="no_icon_file">The icon file does not exist.</string>
+	<string name="no_icon">Could not create icon from icon file.</string>
+	<string name="instr_1">Select Cancel to go back to setup</string>
+	<string name="instr_2">or OK to try to create the shortcut anyway.</string>
+	<string name="create_short">Shortcut</string>
+
+	<!-- About screen text -->
+	<string name="about_text1">hBasic %s</string>
+	<string name="about_text2">	basica is a modern BASIC editor, interpreter,\n
+								and standalone APK compiler for Android,\n
+								featuring VB6/PowerBasic/FreeBasic discipline,\n
+								live autocomplete, GWI Material UI widgets,\n
+								and built-in FTP sync.\n\n
+								Based on RFO BASIC! by Paul Laughton and\n
+								hBasic by humpty, with native GWI components\n
+								modernized from GW with Charlie III.</string>
+	<string name="about_text3">basica %s</string>
+	<!-- About button text -->
+	<string name="about_text_btn_license">License\nInterpreter vs User code</string>
+	<string name="about_text_btn_homepage">basica home page\nAPK download and other links</string>
+	<string name="about_text_btn_forum">basica ad-free forum\non mougino.free.fr</string>
+	<string name="about_text_btn_source">basica source code\nOpen source on GitHub</string>
+
+	<!-- About privacy text -->
+	<string name="about_privacy"><big><u>Privacy</u></big>\nThis app does not collect any private data.</string>
+
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+    <string-array name="font_list_preference">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+    <string-array name="fontvalues_list_preference">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+    <string-array name="orientation_list_preference">
+        <item>Variable By Sensors</item>
+        <item>Fixed Landscape</item>
+        <item>Fixed Portrait</item>  
+        <item>Fixed Reverse Landscape</item>  
+        <item>Fixed Reverse Portrait</item>  
+    </string-array>
+    
+        <string-array name="orientationvalues_list_preference">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <string-array name="csf_list_preference">
+        <item>Monospace</item>
+        <item>Sans Serif</item>
+        <item>Serif</item>
+    </string-array>
+
+    <string-array name="csfvalues_list_preference">
+        <item>MS</item>
+        <item>SS</item>
+        <item>S</item>
+    </string-array>
+
+    <string-array name="empty_console_list_preference">
+        <item>Use text background color</item>
+        <item>Use separator line color</item>
+    </string-array>
+
+    <string-array name="empty_console_values_list_preference">
+        <item>background</item>
+        <item>line</item>
+    </string-array>
+
+    <string-array name="base_drive_names">
+        <item>/mnt/sdcard</item>
+    </string-array>
+
+    <string-array name="base_drive_values">
+        <item>/mnt/sdcard</item>
+    </string-array>
+
+</resources>

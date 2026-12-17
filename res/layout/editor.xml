@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/editorRoot"
+	android:orientation="vertical"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:fitsSystemWindows="true"
+	android:background="#EDF2F7"
+>
+	<!-- Clean Compact Header Bar -->
+	<LinearLayout
+		android:id="@+id/editorHeader"
+		android:orientation="horizontal"
+		android:layout_width="match_parent"
+		android:layout_height="52dp"
+		android:gravity="center_vertical"
+		android:paddingLeft="14dp"
+		android:paddingRight="6dp"
+		android:background="#EDF2F7"
+	>
+		<LinearLayout
+			android:orientation="vertical"
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_weight="1"
+			android:paddingRight="6dp"
+		>
+			<TextView
+				android:id="@+id/tvEditorTitle"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="unnamed program"
+				android:textColor="#1A2230"
+				android:textSize="17sp"
+				android:textStyle="bold"
+				android:singleLine="true"
+				android:ellipsize="end"
+			/>
+			<TextView
+				android:id="@+id/tvEditorSubtitle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:text="basica"
+				android:textColor="#0E8A9E"
+				android:textSize="11sp"
+				android:singleLine="true"
+				android:ellipsize="end"
+			/>
+		</LinearLayout>
+
+		<!-- Compact Borderless Quick Actions -->
+		<LinearLayout
+			android:id="@+id/editorPinnedActions"
+			android:orientation="horizontal"
+			android:layout_width="wrap_content"
+			android:layout_height="match_parent"
+			android:gravity="center_vertical"
+		/>
+
+		<!-- Compact 3-Dot Overflow Icon -->
+		<TextView
+			android:id="@+id/btnEditorMore"
+			android:layout_width="36dp"
+			android:layout_height="40dp"
+			android:gravity="center"
+			android:text="⋮"
+			android:textColor="#1A2230"
+			android:textSize="20sp"
+			android:textStyle="bold"
+			android:background="?android:attr/selectableItemBackground"
+		/>
+	</LinearLayout>
+
+	<View
+		android:id="@+id/editorDivider"
+		android:layout_width="match_parent"
+		android:layout_height="1dp"
+		android:background="#CBD5E1"
+	/>
+
+	<FrameLayout
+		android:layout_width="match_parent"
+		android:layout_height="0dp"
+		android:layout_weight="1"
+	>
+		<view class="com.mougino.basica.Editor$LinedEditText"
+			android:id="@+id/basic_text"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:background="#FFF8FAFC"
+			android:padding="5dip"
+			style="@style/s_edit_text"
+			android:scrollbars="vertical"
+			android:fadingEdge="vertical"
+			android:typeface="monospace"
+			android:gravity="top"
+			android:textSize="18dp"
+			android:inputType="textMultiLine|textNoSuggestions"
+			android:scrollHorizontally="true"
+		/>
+
+		<com.mougino.basica.MinimapView
+			android:id="@+id/codeMinimap"
+			android:layout_width="160dp"
+			android:layout_height="match_parent"
+			android:layout_gravity="right"
+		/>
+	</FrameLayout>
+</LinearLayout>

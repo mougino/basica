@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+	<style name="Hidden_Theme" parent="App_Theme">
+		<item name="android:windowFullscreen">true</item>
+		<item name="android:windowActionBar">false</item>
+		<item name="android:windowNoTitle">true</item>
+		<item name="android:windowBackground">#FFFAF7FC</item>
+		<item name="android:windowIsTranslucent">false</item>
+		<item name="android:windowSplashScreenBackground">#FF000000</item>
+		<item name="android:windowSplashScreenAnimatedIcon">@drawable/blank</item>
+	</style>
+</resources>

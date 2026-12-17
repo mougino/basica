@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/the_text"
+    
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+	style="@style/s_edit_text"
+    android:padding="5dp"
+    android:textSize="25sp" >
+</TextView>

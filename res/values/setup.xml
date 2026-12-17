@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--**************************************************************************************************
+basica / hBasic / BASIC! code follow the GNU General Public License <http://www.gnu.org/licenses/>.
+***************************************************************************************************-->
+<resources>
+	<string name="version">01.00</string>
+	<string name="base_version">02.39</string>
+
+    <!-- The application name displayed in the Launcher -->
+	<string name="app_name">basica</string>
+
+    <!-- The path name for application directories -->
+    <string name="app_path">basica</string>
+
+    <!-- If building APK, set true -->
+	<bool name="is_apk">false</bool>
+
+    <!-- If APK needs a /data/ directory, set true -->
+    <bool name="apk_create_data_dir">true</bool>
+
+    <!-- Option to encrypt (obfuscate) the .bas files in an APK -->
+    <bool name="apk_programs_encrypted">false</bool>
+
+    <!-- The BASIC! program resource to build into the APK -->
+    <!-- Default path is assets/<app_path>/source/ -->
+    <string name="my_program">my_program.bas</string>
+
+    <!-- Titles Console, SELECT/.FILE, TEXT.INPUT, TGET -->
+    <string name="run_name">Program Output</string>
+    <string name="select_name">Select</string>
+    <string name="textinput_name">Text Input</string>
+    <string name="filesel_name">Select Filename</string>
+
+    <!-- The splash screen settings: display, background color, minimum display time -->
+	<bool name="splash_display">false</bool>
+    <color name="splash_color">#FF000000</color>
+	<integer name="splash_time">0</integer>
+
+    <!--
+        Message lines displayed on the opening screen while files are loading.
+        If this array is empty, there will be no progress display while loading files.
+    -->
+    <string-array name="loading_msg">
+    </string-array>
+
+    <!-- String to be displayed as a unit of progress while files are loading -->
+    <string name="progress_marker">.</string>
+
+    <!--
+        If there are any resources or assets that your app wants to have copied
+        into the file system, list them here as <item>file_name</item> tags.
+        The default path for most files is <app_path>/data/
+        The default path for files ending in ".db" is <app_path>/databases/
+        This list is for standalone APKs only; standard BASIC! does not use it.
+        Most apps can leave this empty, using files directly from assets.
+    -->
+    <string-array name="load_file_names">
+    </string-array>
+
+</resources>
