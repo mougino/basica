@@ -25631,11 +25631,11 @@ private boolean executeFILE_SAF_DELETE()	// -humpty 0270 delete a file (saf vers
 		return evalNumExpr();
 	}
 
-	// Read embedded assets/GW2.html as UTF-8 String
-	private String loadGw2HtmlAsset() {
+	// Read embedded assets/GWI.html as UTF-8 String
+	private String loadGwiHtmlAsset() {
 		InputStream is = null;
 		try {
-			is = getAssets().open("GW2.html");
+			is = getAssets().open("GWI.html");
 			ByteArrayOutputStream bos = new ByteArrayOutputStream();
 			byte[] buf = new byte[4096];
 			int n;
@@ -25656,9 +25656,9 @@ private boolean executeFILE_SAF_DELETE()	// -humpty 0270 delete a file (saf vers
 		if (!execute_html_open()) return false;
 		gwiNextId = 0;
 
-		String html = loadGw2HtmlAsset();
+		String html = loadGwiHtmlAsset();
 		if (html == null) {
-			return RunTimeError("GWI.OPEN: could not load assets/GW2.html");
+			return RunTimeError("GWI.OPEN: could not load assets/GWI.html");
 		}
 		String baseURL = getURL(null);
 		if (!baseURL.endsWith("/")) baseURL += File.separatorChar;

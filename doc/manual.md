@@ -4966,7 +4966,7 @@ Execute custom JavaScript code inside the active [GWI](#gwi) page.
 > GWI.EXEC *jsCode$*
 
 **Remarks:**
-Runs *jsCode$* asynchronously inside the GWI WebView context. This provides an escape hatch for advanced DOM manipulation, custom animations, or invoking helper functions in `GW2.html` that are not exposed as dedicated `GWI.*` statements.
+Runs *jsCode$* asynchronously inside the GWI WebView context. This provides an escape hatch for advanced DOM manipulation, custom animations, or invoking helper functions that are not exposed as dedicated `GWI.*` statements.
 
 Use [GWI.DOM$](#gwidom-function) to resolve any numeric widget handle into its HTML `id` string before building *jsCode$*.
 
@@ -4998,7 +4998,7 @@ Initialize and open the [GWI](#gwi) (Graphical Widgets Interface) display mode.
 > GWI.OPEN {*decors*} {, *orientation*} {, *window_bg$*}
 
 **Remarks:**
-`GWI.OPEN` opens the GWI WebView screen and loads the built-in Material UI engine (`GW2.html`). It shares the same optional display parameters as [HTML.OPEN](#html-open):
+`GWI.OPEN` opens the GWI WebView screen and loads the built-in Material UI engine. It shares the same optional display parameters as [HTML.OPEN](#html-open):
 
 * *decors* (optional): bitmask controlling system bars (`1` = show status bar, default `1`; `0` = fullscreen).
 * *orientation* (optional): screen orientation mode (`-1` = automatic per sensor [default], `0` = landscape, `1` = portrait, `2` = reverse landscape, `3` = reverse portrait).
